@@ -1,1 +1,1 @@
-Configurar o git é muito ruim
+Configurar o git é muito ruim 😭
