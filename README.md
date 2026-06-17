@@ -1,1 +1,1 @@
-Configurar o git é muito ruim
+por favor não pede mais para configurar o git
