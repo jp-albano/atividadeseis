@@ -1,1 +1,1 @@
-# atividadeseis
+Configurar o git é muito ruim
